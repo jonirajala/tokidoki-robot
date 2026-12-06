@@ -2,7 +2,9 @@
 
 Hardware documentation for a home robot you can build yourself: an IKEA RÅSKOG cart with two driven wheels, a head
 camera on a mast and SO-101 arms (one now, two planned). The base needs no 3D printing: it is bought parts, aluminium stock and
-hand tools. The arm is the 3D-printed SO-101, bought as a kit. The base costs about €530–650.
+hand tools. The arm is the 3D-printed SO-101, bought as a kit.
+
+The idea is based on [XLeRobot](https://github.com/Vector-Wangel/XLeRobot), a dual-arm mobile home robot. The base costs about €530–650.
 
 <p>
   <img src="images/front.jpg" width="32%" alt="Front">
