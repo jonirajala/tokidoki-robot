@@ -7,6 +7,8 @@ Power and wiring: [electronics.md](electronics.md).
 
 The underside as built: the two wheel modules (wheel, U-channel, coupler, servo), the four plates and the front angle.
 
+The middle basket is left out to save weight. The sim model and the build pages still draw all three:
+
 ![The sim model of the base](../images/robot.png)
 
 ## Rules
@@ -40,7 +42,7 @@ temperature.
 
 **Layout:** the two back casters are replaced by two drive wheels. The two front IKEA swivel casters stay. In MJCF a
 swivel caster is two hinges: a free vertical swivel and the wheel, with the measured offset between them. The C922
-sits on an aluminium mast, the MacBook on the middle shelf and the power station on the bottom shelf, so the weight
+sits on an aluminium mast, the MacBook rides on the cart and the power station on the bottom shelf, so the weight
 stays low.
 
 **Wheel modules.** The goal is that the wheel does not hang on the servo's output bearing. Each wheel module is
