@@ -182,4 +182,4 @@ hinge sets the ~40° downward tilt. The monitor clip alone would sit on the angl
 
 ## Arms
 
-One SO-101 arm is on the cart now; the plan is two. The arms are clamped to the cart's top shelf. Nothing in the base changes.
+One SO-101 arm (3D-printed, bought as a kit) is on the cart now; the plan is two. The arms are clamped to the cart's top shelf. Nothing in the base changes.

@@ -2,7 +2,7 @@
 
 Hardware documentation for a home robot you can build yourself: an IKEA RÅSKOG cart with two driven wheels, a head
 camera on a mast and SO-101 arms (one now, two planned). The base needs no 3D printing: it is bought parts, aluminium stock and
-hand tools. The base costs about €530–650.
+hand tools. The arm is the 3D-printed SO-101, bought as a kit. The base costs about €530–650.
 
 <p>
   <img src="images/front.jpg" width="32%" alt="Front">
@@ -19,7 +19,7 @@ Front, side, and the underside with the two wheel modules and their mount.
 - **Power:** an Anker power station → USB-C 20 V → 12 V regulator → 5 A fuse → switch → servo board.
 - **Computer:** a MacBook on the middle shelf, connected to the servo board and camera by USB.
 - **Camera:** a Logitech C922 on an aluminium mast.
-- **Arms:** one SO-101 arm now, a second planned, clamped to the top shelf.
+- **Arms:** one SO-101 arm (3D-printed, bought as a kit) now, a second planned, clamped to the top shelf.
 
 ## How to build it
 
