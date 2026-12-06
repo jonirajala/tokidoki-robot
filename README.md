@@ -19,7 +19,8 @@ Front, side, and the underside with the two wheel modules and their mount.
 - **Cart:** IKEA RÅSKOG, built with only the top and bottom baskets; the middle one is left out to save weight. Its
   two back casters are replaced by two drive wheels; the two front casters stay.
 - **Drive:** two Waveshare ST3215 bus servos, each turning a 96 mm wheel on its own shaft and bearings (goBILDA parts).
-- **Power:** an Anker power station → USB-C 20 V → 12 V regulator → 5 A fuse → switch → servo board.
+- **Power:** an Anker power station → USB-C 20 V → 12 V regulator → servo board, one such line for the wheels (with a
+  5 A fuse and a switch) and one for the arm.
 - **Computer:** a MacBook riding on the cart, connected to the servo board and camera by USB.
 - **Camera:** a Logitech C922 on an aluminium mast.
 - **Arms:** one SO-101 arm (3D-printed, bought as a kit) now, a second planned, clamped to the top shelf.

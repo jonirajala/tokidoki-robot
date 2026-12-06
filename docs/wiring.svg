@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 640" width="1340" height="640" font-family="Helvetica, Arial, sans-serif">
+<rect width="1340" height="640" fill="white"/>
+<polyline points="190,105.0 430,105.0" fill="none" stroke="#e07b00" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="430,105.0 930,105.0" fill="none" stroke="#d02020" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="1090,105.0 1140,105.0" fill="none" stroke="#888888" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="190,475.0 430,475.0" fill="none" stroke="#e07b00" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="430,475.0 930,475.0" fill="none" stroke="#d02020" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="1090,475.0 1140,475.0" fill="none" stroke="#888888" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="1010,140 1010,255" fill="none" stroke="#2060d0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1010,440 1010,325" fill="none" stroke="#2060d0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="860,290.0 930,290.0" fill="none" stroke="#2060d0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1090,275.0 1115,275.0 1115,245.0 1140,245.0" fill="none" stroke="#2060d0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1090,305.0 1115,305.0 1115,335.0 1140,335.0" fill="none" stroke="#2060d0" stroke-width="4" stroke-linejoin="round"/>
+<rect x="30" y="70" width="160" height="440" rx="10" fill="#eeeeee" stroke="#222" stroke-width="2.5"/>
+<text x="110.0" y="286.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">power station</text>
+<text x="110.0" y="306.0" text-anchor="middle" font-size="14" fill="#333">Anker C300X DC</text>
+<text x="110" y="338.0" text-anchor="middle" font-size="13" fill="#333">USB-C ports,</text>
+<text x="110" y="355.0" text-anchor="middle" font-size="13" fill="#333">20 V each</text>
+<rect x="240" y="70" width="140" height="70" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="310.0" y="101.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">PD cable</text>
+<text x="310.0" y="121.0" text-anchor="middle" font-size="14" fill="#333">20 V, plug cut off</text>
+<rect x="430" y="70" width="160" height="70" rx="10" fill="#dbe6fb" stroke="#222" stroke-width="2.5"/>
+<text x="510.0" y="101.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">12 V regulator</text>
+<text x="510.0" y="121.0" text-anchor="middle" font-size="14" fill="#333">Pololu D36V50F12</text>
+<rect x="640" y="70" width="100" height="70" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="690.0" y="101.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">fuse</text>
+<text x="690.0" y="121.0" text-anchor="middle" font-size="14" fill="#333">mini 5 A</text>
+<rect x="780" y="70" width="100" height="70" rx="10" fill="#fde0e0" stroke="#222" stroke-width="2.5"/>
+<text x="830.0" y="101.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">switch</text>
+<text x="830.0" y="121.0" text-anchor="middle" font-size="14" fill="#333">the stop</text>
+<rect x="930" y="70" width="160" height="70" rx="10" fill="#d9f0dc" stroke="#222" stroke-width="2.5"/>
+<text x="1010.0" y="101.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">servo board</text>
+<text x="1010.0" y="121.0" text-anchor="middle" font-size="14" fill="#333">wheels</text>
+<rect x="1140" y="70" width="170" height="70" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="1225.0" y="101.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">2 wheel servos</text>
+<text x="1225.0" y="121.0" text-anchor="middle" font-size="14" fill="#333">ST3215, ID 1 and 2</text>
+<rect x="240" y="440" width="140" height="70" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="310.0" y="471.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">PD cable</text>
+<text x="310.0" y="491.0" text-anchor="middle" font-size="14" fill="#333">20 V, plug cut off</text>
+<rect x="430" y="440" width="160" height="70" rx="10" fill="#dbe6fb" stroke="#222" stroke-width="2.5"/>
+<text x="510.0" y="471.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">12 V converter</text>
+<text x="510.0" y="491.0" text-anchor="middle" font-size="14" fill="#333">Mean Well DDR-60G-12</text>
+<rect x="930" y="440" width="160" height="70" rx="10" fill="#d9f0dc" stroke="#222" stroke-width="2.5"/>
+<text x="1010.0" y="471.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">servo board</text>
+<text x="1010.0" y="491.0" text-anchor="middle" font-size="14" fill="#333">arm</text>
+<rect x="1140" y="440" width="170" height="70" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="1225.0" y="471.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">SO-101 arm</text>
+<text x="1225.0" y="491.0" text-anchor="middle" font-size="14" fill="#333">6 servos</text>
+<rect x="700" y="255" width="160" height="70" rx="10" fill="#eeeeee" stroke="#222" stroke-width="2.5"/>
+<text x="780.0" y="296.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">MacBook</text>
+<rect x="930" y="255" width="160" height="70" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="1010.0" y="296.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">USB hub</text>
+<rect x="1140" y="228" width="170" height="50" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="1225.0" y="249.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">head camera</text>
+<text x="1225.0" y="269.0" text-anchor="middle" font-size="14" fill="#333">C922</text>
+<rect x="1140" y="302" width="170" height="50" rx="10" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="1225.0" y="323.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">wrist camera</text>
+<text x="1225.0" y="343.0" text-anchor="middle" font-size="14" fill="#333">on the arm</text>
+<text x="405" y="93.0" text-anchor="middle" font-size="14" fill="#e07b00" font-weight="bold">20 V</text>
+<text x="905" y="93.0" text-anchor="middle" font-size="14" fill="#d02020" font-weight="bold">12 V</text>
+<text x="405" y="463.0" text-anchor="middle" font-size="14" fill="#e07b00" font-weight="bold">20 V</text>
+<text x="760" y="463.0" text-anchor="middle" font-size="14" fill="#d02020" font-weight="bold">12 V</text>
+<text x="760" y="501.0" text-anchor="middle" font-size="13" fill="#333">no fuse or switch yet: unplugging the USB-C is the stop</text>
+<text x="1020" y="178" text-anchor="start" font-size="13" fill="#2060d0">USB</text>
+<text x="1020" y="412" text-anchor="start" font-size="13" fill="#2060d0">USB</text>
+<text x="240" y="48" text-anchor="start" font-size="17" fill="#111" font-weight="bold">Wheel power line</text>
+<text x="240" y="418" text-anchor="start" font-size="17" fill="#111" font-weight="bold">Arm power line</text>
+<polyline points="240,215 280,215" fill="none" stroke="#e07b00" stroke-width="5" stroke-linejoin="round"/>
+<text x="292" y="220" text-anchor="start" font-size="14" fill="#222">20 V from a USB-C port (PD trigger cable)</text>
+<polyline points="240,241 280,241" fill="none" stroke="#d02020" stroke-width="5" stroke-linejoin="round"/>
+<text x="292" y="246" text-anchor="start" font-size="14" fill="#222">12 V, a + and − pair of 1.5 mm² wire; fuse and switch are on +</text>
+<polyline points="240,267 280,267" fill="none" stroke="#2060d0" stroke-width="5" stroke-linejoin="round"/>
+<text x="292" y="272" text-anchor="start" font-size="14" fill="#222">USB data to the MacBook</text>
+<polyline points="240,293 280,293" fill="none" stroke="#888888" stroke-width="5" stroke-linejoin="round"/>
+<text x="292" y="298" text-anchor="start" font-size="14" fill="#222">servo bus cable (power and data, servo to servo)</text>
+<text x="30" y="582" text-anchor="start" font-size="14" fill="#222">Each servo board has its own 12 V line from its own USB-C port. Nothing is connected to a servo board until its 12 V reads 12.0 V on a multimeter.</text>
+<text x="30" y="606" text-anchor="start" font-size="14" fill="#222">The MacBook charges from another port of the power station, or runs on its own battery.</text>
+</svg>

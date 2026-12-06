@@ -5,7 +5,10 @@ Parts and shops: [bom.md](bom.md).
 
 ## Wiring diagram
 
-![Wiring](build/step_12.png)
+![Wiring: the wheel line, the arm line and the USB connections](wiring.svg)
+
+The wheels and the arm each have their own 12 V line from their own USB-C port of the power station. Both servo
+boards and both cameras connect to the MacBook by USB.
 
 ## Power
 The servos and boards are rated for at most 12.6 V. The power station's USB-C ports offer only 5/9/15/20/28 V (no
